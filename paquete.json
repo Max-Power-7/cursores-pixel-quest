@@ -1,0 +1,23 @@
+﻿{
+    "nombre": "Pixel Quest",
+    "descripcion": "17 cursores animados de videojuegos (espada, moneda, mira...)",
+    "cursores": {
+        "Arrow": "cursores/normal.ani",
+        "Help": "cursores/ayuda.ani",
+        "AppStarting": "cursores/segundo-plano.ani",
+        "Wait": "cursores/ocupado.ani",
+        "Crosshair": "cursores/precision.ani",
+        "IBeam": "cursores/texto.ani",
+        "NWPen": "cursores/escritura.ani",
+        "No": "cursores/no-disponible.ani",
+        "SizeNS": "cursores/redim-vertical.ani",
+        "SizeWE": "cursores/redim-horizontal.ani",
+        "SizeNWSE": "cursores/redim-diagonal-1.ani",
+        "SizeNESW": "cursores/redim-diagonal-2.ani",
+        "SizeAll": "cursores/mover.ani",
+        "UpArrow": "cursores/arriba.ani",
+        "Hand": "cursores/enlace.ani",
+        "Pin": "cursores/ubicacion.ani",
+        "Person": "cursores/persona.ani"
+    }
+}
